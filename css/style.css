@@ -355,3 +355,12 @@ pre:focus-visible,
     .card, .nav-links a { transition: none; }
     .card:hover { transform: none; }
 }
+
+/* 12. Custom mouse cursor */
+body {
+    cursor: url("../assets/images/cursor-arrow.svg") 3 2, auto;
+}
+
+a, button {
+    cursor: url("../assets/images/cursor-sparkle.svg") 16 16, pointer;
+}
