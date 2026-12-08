@@ -1,9 +1,9 @@
 # CCCS 101 E-Portfolio
 
-**Student:** Trisha Mae A. Francisco
-**Section:** BSCS 1-B
-**GitHub repository:** https://github.com/trfrancisco-collab/cccs101-portfolio
-**Live site:** https://trfrancisco-collab.github.io/cccs101-portfolio/
+Student: Trisha Mae A. Francisco
+Section: BSCS 1-B
+GitHub repository: https://github.com/trfrancisco-collab/cccs101-portfolio
+Live site: https://trfrancisco-collab.github.io/cccs101-portfolio/
 
 ## Pages
 - index.html: Home page with featured learning areas
