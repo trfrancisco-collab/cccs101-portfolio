@@ -11,6 +11,7 @@
 :root {
     --color-primary: #646117;
     --color-accent: #fffaa0;
+    --color-light-gray: #e5e5e5;
     --color-teal: #396666;
     --color-dark: #14140e;
     --color-text: #1c1c16;
@@ -394,4 +395,10 @@ a, button {
 
 .featured-areas .card:nth-child(3) .btn {
     background-color: var(--color-surface);
+}
+
+/* 14. Light gray button on the Computer Systems card */
+.featured-areas .card:nth-child(2) .btn {
+    background-color: var(--color-light-gray);
+    border-color: var(--color-light-gray);
 }
