@@ -11,6 +11,7 @@
 :root {
     --color-primary: #646117;
     --color-accent: #fffaa0;
+    --color-teal: #396666;
     --color-dark: #14140e;
     --color-text: #1c1c16;
     --color-muted: #494739;
@@ -363,4 +364,34 @@ body {
 
 a, button {
     cursor: url("../assets/images/cursor-sparkle.svg") 16 16, pointer;
+}
+
+/* 13. Home card colors */
+/* Second card: Computer Systems in slate teal */
+.featured-areas .card:nth-child(2) {
+    background-color: var(--color-teal);
+    border-color: var(--color-teal);
+}
+
+.featured-areas .card:nth-child(2) h3,
+.featured-areas .card:nth-child(2) p {
+    color: var(--color-surface);
+}
+
+.featured-areas .card:nth-child(2) a:focus-visible {
+    outline-color: var(--color-accent);
+}
+
+/* Third card: Networks and Security in lemon yellow */
+.featured-areas .card:nth-child(3) {
+    background-color: var(--color-accent);
+    border-color: var(--color-text);
+}
+
+.featured-areas .card:nth-child(3) p {
+    color: var(--color-text);
+}
+
+.featured-areas .card:nth-child(3) .btn {
+    background-color: var(--color-surface);
 }
