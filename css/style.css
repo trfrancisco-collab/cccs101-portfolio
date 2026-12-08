@@ -237,3 +237,10 @@ button { margin-top: 1rem; padding: 0.5rem 1rem; }
     .card, .nav-links a { transition: none; }
     .card:hover { transform: none; }
 }
+
+/* 13. Computational thinking cards */
+pre { max-height: 20rem; overflow: auto; }
+pre:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+@media (min-width: 769px) {
+    #computational-thinking .card { flex-basis: 45%; }
+}
