@@ -229,6 +229,50 @@ END</code></pre>
                     <p><strong>What I did:</strong> I created a flowchart that checks a student's attendance rate and midterm status. If attendance is below 80%, the student must submit an appeal letter. If only the midterm was missed, the makeup rule applies. Once all three grades are complete, it averages them to get the semester grade.</p>
                     <p><strong>What I learned:</strong> I learned how to handle special cases, like requiring an approval letter for low attendance, before computing a student's semester grade.</p>
                 </article>
+                <article class="card">
+    <h3>Municipal Water Tariff Billing Flowchart</h3>
+    <p class="artifact-meta">Source: Midterm Project, Learning Task 2, Problem Set 1 | Type: Flowchart | Skills: Decision Logic, Tiered Computation, Desk Checking</p>
+    <figure>
+        <img src="assets/images/water-bill-flowchart.png" width="900" height="1929" alt="Flowchart that reads water consumption and senior status, splits consumption into tiers, computes the tier charges plus a 120 peso base fee, takes 5 percent off for senior citizens, adds a 35 peso surcharge and displays the bill.">
+        <figcaption>Tiered water billing with a senior discount. <a href="assets/images/water-bill-flowchart.png">Open full-size flowchart</a></figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I designed a flowchart for a tiered water bill and traced it with readings of 8, 28 and 42 cubic meters.</p>
+    <p><strong>What I learned:</strong> My conditions work for whole numbers, but a reading such as 10.5 falls between two ranges, so range limits should connect without gaps.</p>
+</article>
+<article class="card">
+    <h3>Canteen Meal Discount Pseudocode</h3>
+    <p class="artifact-meta">Source: Assignment 1, Campus Canteen Meal Discount Calculator | Type: Pseudocode | Skills: Input Validation, Selection, Computation</p>
+    <pre tabindex="0" role="region" aria-label="Canteen discount pseudocode"><code>BEGIN CanteenDiscountCalculator
+    READ customer_name
+    READ meal_price
+    READ has_id
+
+    IF meal_price &lt;= 0 THEN
+        PRINT "Error: Meal price must be greater than zero."
+    ELSE
+        IF has_id == "YES" THEN
+            SET discount = meal_price * 0.20
+            SET status = "Student Discount Applied"
+        ELSE
+            SET discount = 0.00
+            SET status = "Regular Price"
+        ENDIF
+
+        SET final_bill = meal_price - discount
+
+        PRINT "=== CSPC CANTEEN MEAL RECEIPT ==="
+        PRINT "Customer Name: " + customer_name
+        PRINT "Original Price: Php " + meal_price
+        PRINT "Discount Status: " + status
+        PRINT "Discount Amount: Php " + discount
+        PRINT "----------------------------------"
+        PRINT "Total to Pay: Php " + final_bill
+        PRINT "=================================="
+    ENDIF
+END CanteenDiscountCalculator</code></pre>
+    <p><strong>What I did:</strong> I completed the five missing statements in the given pseudocode.</p>
+    <p><strong>What I learned:</strong> Checking for an invalid price first stops the program from computing a bill with wrong input.</p>
+</article>
             </div>
         </section>
 
