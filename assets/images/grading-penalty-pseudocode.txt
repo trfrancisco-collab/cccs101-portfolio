@@ -1,0 +1,86 @@
+START
+
+// Step 1: Initialize rubric weights and late penalty tiers
+SET MAX_CORRECTNESS = 40
+SET MAX_TIMELINESS = 20
+SET MAX_STRUCTURE = 15
+SET MAX_VALIDATION = 15
+SET MAX_OUTPUT = 10
+SET PENALTY_1_DAY = 10
+SET PENALTY_2_DAYS = 20
+SET PENALTY_1_WEEK = 25
+
+// Step 2: Input student exercise details and rubric scores
+PROMPT "Enter student name: "
+INPUT student_name
+PROMPT "Enter hands-on exercise ID/title: "
+INPUT exercise_id
+PROMPT "Is the exercise submitted? (YES / NO): "
+INPUT is_submitted
+IF is_submitted != "YES" THEN
+    OUTPUT "=== HANDS-ON EXERCISE GRADE REPORT ==="
+    OUTPUT "Student Name : ", student_name
+    OUTPUT "Exercise     : ", exercise_id
+    OUTPUT "Final Score  : 0 / 100"
+    OUTPUT "Status       : NOT SUBMITTED (0 Points)"
+    END
+END IF
+PROMPT "Enter days late (0 = On Time, 1 = 1 Day Late, 2 = 2 Days Late, 7 = 1 Week Late): "
+INPUT days_late
+PROMPT "Enter Correctness & Logic score (0-40): "
+INPUT correctness_score
+PROMPT "Enter Code Structure & Readability score (0-15): "
+INPUT structure_score
+PROMPT "Enter Input Validation & Error Handling score (0-15): "
+INPUT validation_score
+PROMPT "Enter Output Clarity & Completeness score (0-10): "
+INPUT output_score
+
+// Step 3: Evaluate submission timeliness and calculate late penalty
+IF days_late <= 0 THEN
+    SET timeliness_status = "ON TIME"
+    SET timeliness_score = MAX_TIMELINESS
+    SET late_penalty = 0
+ELSE IF days_late == 1 THEN
+    SET timeliness_status = "1 DAY AFTER DEADLINE"
+    SET timeliness_score = MAX_TIMELINESS
+    SET late_penalty = PENALTY_1_DAY
+ELSE IF days_late == 2 THEN
+    SET timeliness_status = "2 DAYS AFTER DEADLINE"
+    SET timeliness_score = MAX_TIMELINESS
+    SET late_penalty = PENALTY_2_DAYS
+ELSE IF days_late <= 7 THEN
+    SET timeliness_status = "1 WEEK AFTER DEADLINE"
+    SET timeliness_score = MAX_TIMELINESS
+    SET late_penalty = PENALTY_1_WEEK
+ELSE
+    OUTPUT "STATUS: OVERDUE BEYOND 1 WEEK LIMIT - FLAGGED FOR INSTRUCTOR REVIEW"
+    END
+END IF
+
+// Step 4: Compute raw and final exercise grade
+CALCULATE raw_score = correctness_score + timeliness_score + structure_score + validation_score + output_score
+CALCULATE final_score = raw_score - late_penalty
+IF final_score < 0 THEN
+    SET final_score = 0
+END IF
+IF final_score >= 75 THEN
+    SET remarks = "PASSED"
+ELSE
+    SET remarks = "NEEDS IMPROVEMENT / FAILED"
+END IF
+
+// Step 5: Display exercise grading summary
+OUTPUT "=== HANDS-ON EXERCISE GRADE REPORT ==="
+OUTPUT "Student Name      : ", student_name
+OUTPUT "Exercise          : ", exercise_id
+OUTPUT "Submission Timing : ", timeliness_status
+OUTPUT "Correctness (40)  : ", correctness_score
+OUTPUT "Timeliness (20)   : ", timeliness_score
+OUTPUT "Structure (15)    : ", structure_score
+OUTPUT "Validation (15)   : ", validation_score
+OUTPUT "Output (10)       : ", output_score
+OUTPUT "Late Penalty      : -", late_penalty, " pts"
+OUTPUT "Final Score       : ", final_score, " / 100"
+OUTPUT "Remarks           : ", remarks
+END
