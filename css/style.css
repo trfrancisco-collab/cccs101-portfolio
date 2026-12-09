@@ -573,3 +573,20 @@ main:has(.project-group:target) .show-all { display: block; }
 .experience .card:nth-child(2) p {
     color: var(--color-surface);
 }
+
+/* 21. Domains spacing */
+#applied-fields,
+#emerging-tech,
+#local-needs {
+    margin-top: 3rem;
+}
+
+#applied-fields { margin-top: 2rem; }
+
+#applied-fields .cards-grid { gap: 2rem; }
+
+#local-needs h3 { margin-top: 1.75rem; }
+
+#local-needs h3 + p { margin-bottom: 0.5rem; }
+
+aside { margin-top: 3rem; }
