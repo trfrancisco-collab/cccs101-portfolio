@@ -458,3 +458,30 @@ a, button {
 .show-all { display: none; }
 main:has(.project-group:target) .project-group:not(:target) { display: none; }
 main:has(.project-group:target) .show-all { display: block; }
+
+/* 17. About photo */
+.about-photo {
+    float: right;
+    width: 16rem;
+    margin: 0 0 1rem 1.5rem;
+    padding: 0.75rem;
+    text-align: center;
+    background-color: var(--color-tint);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+}
+
+@media (max-width: 768px) {
+    .about-photo {
+        float: none;
+        max-width: 100%;
+        margin: 0 auto 1.5rem;
+    }
+}
