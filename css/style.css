@@ -512,3 +512,8 @@ main:has(.project-group:target) .show-all { display: block; }
     max-width: 36rem;
     margin: 0 auto 1.5rem;
 }
+
+/* 19. Experiences */
+.experience { clear: both; }
+.experience h4 { margin-top: 0; }
+.experience, .skills, .traits { margin-top: 2rem; }
