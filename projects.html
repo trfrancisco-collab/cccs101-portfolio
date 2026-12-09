@@ -330,6 +330,45 @@ END CanteenDiscountCalculator</code></pre>
                     <p><strong>What I learned:</strong> A leaked or guessed password alone is not enough to get in when a second factor is required.</p>
                 </article>
 
+                <article class="card code-card">
+                    <h3>Enrollment Form Checker</h3>
+                    <p class="artifact-meta">Source: CCCS 102 Fundamentals of Programming, Learning Task 3, Problem 1 | Type: Python code | Skills: Regular Expressions, Input Validation, Loops</p>
+                    <pre tabindex="0" role="region" aria-label="Enrollment Form Checker code excerpt"><code>STUDENT_ID = re.compile(r"\d{4}-\d{5}")
+SECTION = re.compile(r"[A-Z]{2,5}-\d[A-Z]")
+MOBILE = re.compile(r"(09|\+639)\d{9}")
+
+for label, value, pattern in fields:
+   if pattern.fullmatch(value):
+        print(f"{label}: {value} -&gt; VALID")
+   else:
+        print(f"{label}: {value} -&gt; INVALID")
+
+        invalid_count += 1</code></pre>
+                    <p>Excerpt from my code: the three patterns and the checking loop.</p>
+                    <p><strong>What I did:</strong> I wrote a Python program that checks a student ID, a section, and a mobile number against a pattern for each field.</p>
+                    <p><strong>What I learned:</strong> fullmatch() requires the whole value to fit the pattern, so extra characters are not accepted. Checking input helps keep wrong data out of a system.</p>
+                </article>
+                <article class="card code-card">
+                    <h3>Privacy Masker</h3>
+                    <p class="artifact-meta">Source: CCCS 102 Fundamentals of Programming, Learning Task 3, Problem 2 | Type: Python code | Skills: Regular Expressions, Data Privacy, Counters</p>
+                    <pre tabindex="0" role="region" aria-label="Privacy Masker code excerpt"><code>MOBILE = re.compile(r"\b(09\d{2})\d{4}(\d{3})\b")
+
+for _ in range(n):
+    line = input()
+
+    masked, m_count = MOBILE.subn(r"\1****\2", line)
+    masked, e_count = EMAIL.subn(r"\1***\2", masked)
+
+    total_mobiles += m_count
+    total_emails += e_count
+    if m_count &gt; 0 or e_count &gt; 0:
+        lines_changed += 1
+
+    print(masked)</code></pre>
+                    <p>Excerpt from my code: the mobile pattern and the masking loop. The email pattern and summary lines are not shown.</p>
+                    <p><strong>What I did:</strong> I wrote a Python program that hides parts of mobile numbers and email addresses in lines of text and counts what it masked.</p>
+                    <p><strong>What I learned:</strong> Capturing groups keep only the chosen parts of a value, and subn() reports how many replacements were made. Masking helps protect personal information before text is shared.</p>
+                </article>
             </div>
         </section>
     </main>

@@ -517,3 +517,22 @@ main:has(.project-group:target) .show-all { display: block; }
 .experience { clear: both; }
 .experience h4 { margin-top: 0; }
 .experience, .skills, .traits { margin-top: 2rem; }
+
+/* 20. Code cards */
+.code-card { min-width: 0; }
+.code-card pre {
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 0.75rem;
+    font-size: 0.8rem;
+    text-align: left;
+    color: var(--color-text);
+    background-color: var(--color-tint);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+.code-card pre code {
+    color: inherit;
+    background: none;
+    padding: 0;
+}
