@@ -590,3 +590,5 @@ main:has(.project-group:target) .show-all { display: block; }
 #local-needs h3 + p { margin-bottom: 0.5rem; }
 
 aside { margin-top: 3rem; }
+
+#github-links { margin-top: 2rem; }
