@@ -6,3 +6,6 @@ desktop.ini
 # Editor settings that are personal to each computer
 .vscode/evidence/
 *.zip
+
+evidence/
+*.zip
