@@ -536,3 +536,44 @@ main:has(.project-group:target) .show-all { display: block; }
     background: none;
     padding: 0;
 }
+
+/* 21. Framed skills and traits, colored experience cards */
+.skills,
+.traits {
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.skills h2,
+.traits h2 {
+    display: inline-block;
+    margin-top: 0;
+    padding: 0.25rem 1rem;
+    color: var(--color-text);
+    background-color: var(--color-accent);
+    border-radius: var(--radius);
+}
+
+/* Student Council card: lemon yellow like Networks and Security */
+.experience .card:nth-child(1) {
+    background-color: var(--color-accent);
+    border-color: var(--color-text);
+}
+
+.experience .card:nth-child(1) h4,
+.experience .card:nth-child(1) p {
+    color: var(--color-text);
+}
+
+/* DEVCON card: slate teal like Computer Systems */
+.experience .card:nth-child(2) {
+    background-color: var(--color-teal);
+    border-color: var(--color-teal);
+}
+
+.experience .card:nth-child(2) h4,
+.experience .card:nth-child(2) p {
+    color: var(--color-surface);
+}
