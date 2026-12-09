@@ -402,3 +402,59 @@ a, button {
     background-color: var(--color-light-gray);
     border-color: var(--color-light-gray);
 }
+
+/* 15. Home welcome host */
+.hero-section.has-host {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.capy-host {
+    flex: 0 0 20rem;
+    max-width: 100%;
+    margin: 0;
+    padding: 1rem;
+    background-color: var(--color-tint);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.capy-host img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.capy-host figcaption {
+    padding: 0.75rem;
+    text-align: center;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.page-previews { margin-top: 2.5rem; }
+
+@media (max-width: 768px) {
+    .hero-section.has-host { flex-direction: column; }
+    .capy-host {
+        flex: none;
+        width: 100%;
+        max-width: 20rem;
+    }
+}
+
+/* 16. Show only the chosen project group */
+.project-group { scroll-margin-top: 6rem; }
+.show-all { display: none; }
+main:has(.project-group:target) .project-group:not(:target) { display: none; }
+main:has(.project-group:target) .show-all { display: block; }
