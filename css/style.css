@@ -613,3 +613,20 @@ aside { margin-top: 3rem; }
 .quick-facts dt { font-weight: 600; margin-top: 0.75rem; }
 
 .quick-facts dd { margin-left: 0; }
+
+/* 23. About page: stack on phones and larger text */
+@media (max-width: 768px) {
+    .profile { flex-direction: column; align-items: stretch; }
+    .profile-text { flex: none; width: 100%; }
+}
+
+.profile-text p,
+.profile ~ .project-group p,
+.quick-facts dt,
+.quick-facts dd,
+.skills li,
+.traits li,
+.experience .card p {
+    font-size: 1.125rem;
+    line-height: 1.7;
+}
