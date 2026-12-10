@@ -441,11 +441,12 @@ body {
 .page-previews { margin-top: 2.5rem; }
 
 @media (max-width: 768px) {
-    .hero-section.has-host { flex-direction: column; }
-    .capy-host {
+    .profile { flex-direction: column; }
+    .about-photo {
         flex: none;
         width: 100%;
-        max-width: 20rem;
+        max-width: 16rem;
+        margin: 0 auto;
     }
 }
 
