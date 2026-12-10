@@ -441,12 +441,11 @@ body {
 .page-previews { margin-top: 2.5rem; }
 
 @media (max-width: 768px) {
-    .profile { flex-direction: column; }
-    .about-photo {
+    .hero-section.has-host { flex-direction: column; }
+    .capy-host {
         flex: none;
         width: 100%;
-        max-width: 16rem;
-        margin: 0 auto;
+        max-width: 20rem;
     }
 }
 
@@ -461,6 +460,11 @@ main:has(.project-group:target) .show-all { display: block; }
     flex: 0 0 16rem;
     width: 16rem;
     margin: 0;
+    padding: 0.75rem;
+    text-align: center;
+    background-color: var(--color-tint);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
 }
 
 .about-photo img {
@@ -471,10 +475,12 @@ main:has(.project-group:target) .show-all { display: block; }
 }
 
 @media (max-width: 768px) {
+    .profile { flex-direction: column; }
     .about-photo {
-        float: none;
-        max-width: 100%;
-        margin: 0 auto 1.5rem;
+        flex: none;
+        width: 100%;
+        max-width: 16rem;
+        margin: 0 auto;
     }
 }
 
@@ -589,7 +595,6 @@ aside { margin-top: 3rem; }
 
 #github-links { margin-top: 2rem; }
 
-
 /* 22. About profile layout and quick facts */
 .profile {
     display: flex;
@@ -608,9 +613,3 @@ aside { margin-top: 3rem; }
 .quick-facts dt { font-weight: 600; margin-top: 0.75rem; }
 
 .quick-facts dd { margin-left: 0; }
-
-.profile-text p,
-.profile + .project-group p {
-    font-size: 1.1rem;
-    line-height: 1.7;
-}

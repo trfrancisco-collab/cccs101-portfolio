@@ -5,8 +5,7 @@ Section: BSCS 1-B
 
 GitHub repository: https://github.com/trfrancisco-collab/cccs101-portfolio
 Live site: https://trfrancisco-collab.github.io/cccs101-portfolio/
-Video Presentation: https://youtu.be/tgfJQrSq970?si=ihxfbARCH1icz9hx (Note: I drafted the code on my phone and had limited access to our shared family laptop, which is used for work. I initially recorded the presentation on the laptop based on the earlier handout, leaving the updated code walkthrough to be recorded on my phone after the instructions changed before submission.)
-```[cite: 6]
+Video Presentation: https://youtu.be/tgFJQrsq970?si=ihxfbARCH1icz9hx
 
 ## Pages
 - index.html: Home page with featured learning areas
