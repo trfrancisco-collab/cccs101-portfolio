@@ -608,3 +608,9 @@ aside { margin-top: 3rem; }
 .quick-facts dt { font-weight: 600; margin-top: 0.75rem; }
 
 .quick-facts dd { margin-left: 0; }
+
+.profile-text p,
+.profile + .project-group p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
