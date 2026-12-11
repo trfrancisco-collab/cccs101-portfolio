@@ -5,6 +5,7 @@ Section: BSCS 1-B
 
 GitHub repository: https://github.com/trfrancisco-collab/cccs101-portfolio
 Live site: https://trfrancisco-collab.github.io/cccs101-portfolio/
+Demo video: https://youtu.be/alHmhgUFyjg
 
 ## Pages
 - index.html: Home page with featured learning areas
