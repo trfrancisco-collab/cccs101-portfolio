@@ -630,3 +630,19 @@ aside { margin-top: 3rem; }
     font-size: 1.125rem;
     line-height: 1.7;
 }
+
+/* 24. About introduction: larger text, centered beside the photo */
+.profile { align-items: center; }
+
+.profile-text h2 { font-size: 2.25rem; }
+
+.profile-text p {
+    font-size: 1.375rem;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .profile { align-items: stretch; }
+    .profile-text h2 { font-size: 2rem; }
+    .profile-text p { font-size: 1.2rem; }
+}
